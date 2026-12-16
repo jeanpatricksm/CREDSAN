@@ -1,6 +1,6 @@
-# Bélier
+# Béliers
 
-Página de apresentação da Bélier, correspondente CAIXA e despachante imobiliário em Curitiba, Piçarras e Itumbiara.
+Página de apresentação da Béliers, correspondente CAIXA e despachante imobiliário em Curitiba, Piçarras e Itumbiara.
 
 Página no ar: https://jeanpatricksm.github.io/CREDSAN/
 
@@ -37,8 +37,8 @@ Seguem o [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0
 
 ## Logo e cores
 
-- O cifrão da marca fica em `src/componentes/cifrao.ts`: com riscos para tamanhos grandes e liso para os pequenos. O logo completo fica em `src/componentes/Logo.tsx`.
-- As cores do seletor ficam em `src/dados/temas.ts` e `src/estilos/global.css`. Dá para mandar o link já na cor: `?cor=993399` ou `?cor=3E0633`.
+- O cifrão da marca fica em `src/componentes/cifrao.ts`: com riscos para tamanhos grandes e liso para os pequenos. O nome, com o cifrão no lugar do S, fica em `src/componentes/Logo.tsx`.
+- As cores ficam em `src/estilos/global.css`.
 
 ## Quando o site for lançado
 

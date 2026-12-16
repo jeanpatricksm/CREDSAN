@@ -1,33 +1,8 @@
 /*
- * marca: a cor principal (Orquídea), em botões, títulos e fundos escuros
+ * marca: a cor principal (roxo-ameixa), em botões, títulos e fundos escuros
  * tinta: texto sobre fundos coloridos ou dourados, onde a marca ficaria difícil de ler
  */
 :root {
-  --marca: #993399;
-  --tinta: #4f1a4f;
-  --marca-media: #ad48ad;
-  --marca-clara: #dfb3df;
-  --marca-suave: #ebcdeb;
-  --marca-fundo: #f7ecf7;
-  --gelo: #f3e0f3;
-  --nevoa: #fbf5fb;
-  --linha: #eedfee;
-  --texto: #674d67;
-  --texto-claro: #fbeafb;
-
-  --ouro: #d4a544;
-  --ouro-claro: #f0d490;
-  --ouro-texto: #9c7015;
-  --creme-fundo: #faf1e0;
-
-  --serifa: 'Newsreader', Georgia, serif;
-  --sem-serifa: 'Figtree', 'Segoe UI', sans-serif;
-  --margem: clamp(20px, 5.5vw, 88px);
-  --sombra: 0 22px 44px -22px color-mix(in srgb, var(--marca) 38%, transparent);
-}
-
-/* Ameixa, a outra opção do seletor de cor */
-:root[data-tema='3E0633'] {
   --marca: #3e0633;
   --tinta: #3e0633;
   --marca-media: #7a2a68;
@@ -39,6 +14,16 @@
   --linha: #e9dae5;
   --texto: #634a5d;
   --texto-claro: #ecd7e6;
+
+  --ouro: #d4a544;
+  --ouro-claro: #f0d490;
+  --ouro-texto: #9c7015;
+  --creme-fundo: #faf1e0;
+
+  --serifa: 'Newsreader', Georgia, serif;
+  --sem-serifa: 'Figtree', 'Segoe UI', sans-serif;
+  --margem: clamp(20px, 5.5vw, 88px);
+  --sombra: 0 22px 44px -22px color-mix(in srgb, var(--marca) 38%, transparent);
 }
 
 html {
