@@ -26,6 +26,21 @@
   --sombra: 0 22px 44px -22px color-mix(in srgb, var(--marca) 38%, transparent);
 }
 
+/* Ameixa, a outra opção do seletor de cor */
+:root[data-tema='3E0633'] {
+  --marca: #3e0633;
+  --tinta: #3e0633;
+  --marca-media: #7a2a68;
+  --marca-clara: #cfa9c6;
+  --marca-suave: #dfc6d9;
+  --marca-fundo: #f5ebf2;
+  --gelo: #eedfea;
+  --nevoa: #faf4f8;
+  --linha: #e9dae5;
+  --texto: #634a5d;
+  --texto-claro: #ecd7e6;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 72px;

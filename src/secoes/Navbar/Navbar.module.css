@@ -52,7 +52,7 @@
 .marca svg {
   display: block;
   width: auto;
-  height: 34px;
+  height: 48px;
   transition: height var(--curva);
 }
 
@@ -102,7 +102,7 @@
 }
 
 .compacta .marca svg {
-  height: 28px;
+  height: 42px;
 }
 
 @media (max-width: 820px) {
@@ -115,7 +115,7 @@
   }
 
   .marca svg {
-    height: 32px;
+    height: 44px;
   }
 
   .compacta .capsula {

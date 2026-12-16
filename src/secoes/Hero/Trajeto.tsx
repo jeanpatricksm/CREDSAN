@@ -1,4 +1,5 @@
 import { Check } from '../../componentes/Check'
+import { ALTURA_CIFRAO, cifrao, cifraoLiso } from '../../componentes/cifrao'
 import { conversa, documentos } from '../../dados/conversa'
 import { cores } from '../../estilos/cores'
 import { BRILHOS, ESTACOES, PARTICULAS, titulos } from './animacao/roteiro'
@@ -6,7 +7,6 @@ import { Folhas } from './Folhas'
 import estilos from './Trajeto.module.css'
 
 const CAMINHO = 'M80 350Q220 190 360 350'
-const CIFRAO = 'M27-24C21-40-27-42-27-17-27 7 27-9 27 17 27 42-24 40-29 21M0-54V54'
 const ESTRELA = 'M0-16C2-4 4-2 16 0 4 2 2 4 0 16-2 4-4 2-16 0-4-2-2-4 0-16z'
 
 /** Uma linha do título, com cada letra separada para entrar uma por vez. */
@@ -42,7 +42,7 @@ function Particula({ indice }: { indice: number }) {
       <>
         <circle r="11" fill={cores.ouro} />
         <circle r="8" fill="none" stroke={cores.ouroClaro} strokeWidth="1.5" />
-        <path d="M3.5-3C3-5.2-3.5-5.2-3.5-2-3.5 1 3.5-1 3.5 2 3.5 5.2-3 5.2-3.8 3M0-7v14" fill="none" stroke={cores.creme} strokeWidth="1.8" strokeLinecap="round" />
+        <path d={cifraoLiso} transform={`scale(${14 / ALTURA_CIFRAO})`} fill={cores.creme} />
       </>
     )
   if (indice % 2 === 1) return <rect x="-5" y="-3" width="10" height="6" rx="1.5" fill={[cores.ouroClaro, cores.ouro, '#fff'][indice % 3]} />
@@ -113,8 +113,8 @@ export function Trajeto() {
               </g>
               <g data-filme="moeda" opacity="0">
                 <circle r="74" fill="none" stroke={cores.ouroClaro} strokeWidth="5" />
-                <path d={CIFRAO} transform="translate(2.5 3)" fill="none" stroke={cores.bronze} strokeWidth="12" strokeLinecap="round" />
-                <path d={CIFRAO} fill="none" stroke={cores.creme} strokeWidth="12" strokeLinecap="round" />
+                <path d={cifrao} transform={`translate(2.5 3) scale(${120 / ALTURA_CIFRAO})`} fill={cores.bronze} />
+                <path d={cifrao} transform={`scale(${120 / ALTURA_CIFRAO})`} fill={cores.creme} />
                 <g clipPath="url(#recorte-moeda)">
                   <rect data-filme="reflexo" x="-22" y="-130" width="44" height="260" fill="#fff" opacity=".5" />
                 </g>

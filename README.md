@@ -1,6 +1,6 @@
-# Credsan
+# Bélier
 
-Página de apresentação da Credsan, correspondente CAIXA e despachante imobiliário em Curitiba, Piçarras e Itumbiara.
+Página de apresentação da Bélier, correspondente CAIXA e despachante imobiliário em Curitiba, Piçarras e Itumbiara.
 
 Página no ar: https://jeanpatricksm.github.io/CREDSAN/
 
@@ -35,8 +35,11 @@ Todo push na `main` publica a página sozinho, pelo GitHub Actions.
 
 Seguem o [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/): `feat:`, `fix:`, `refactor:`, `docs:`, `style:`, `ci:`.
 
-## Quando o nome novo for escolhido
+## Logo e cores
 
-1. Trocar o nome em `src/dados/empresa.ts`. Ele muda no título, na navbar e na conversa do iPhone.
-2. Trocar o logo em `src/componentes/Logo.tsx` e os arquivos em `public/img/`.
-3. Apagar a linha `noindex` do `index.html`, que hoje impede a página de aparecer no Google.
+- O cifrão da marca fica em `src/componentes/cifrao.ts`: com riscos para tamanhos grandes e liso para os pequenos. O logo completo fica em `src/componentes/Logo.tsx`.
+- As cores do seletor ficam em `src/dados/temas.ts` e `src/estilos/global.css`. Dá para mandar o link já na cor: `?cor=993399` ou `?cor=3E0633`.
+
+## Quando o site for lançado
+
+Apagar a linha `noindex` do `index.html`, que hoje impede a página de aparecer no Google.

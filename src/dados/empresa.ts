@@ -1,6 +1,6 @@
-/** Dados da empresa. Ao escolher o nome novo, é aqui que ele muda. */
+/** Dados da empresa. */
 export const empresa = {
-  nome: 'Credsan',
+  nome: 'Bélier',
   ramo: 'Correspondente CAIXA e despachante imobiliário',
   descricao:
     'Correspondente CAIXA e despachante imobiliário em Curitiba, Piçarras e Itumbiara. Você escolhe a casa, a papelada é com a gente.',
