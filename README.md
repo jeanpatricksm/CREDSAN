@@ -4,23 +4,39 @@ Página de apresentação da Credsan, correspondente CAIXA e despachante imobili
 
 Página no ar: https://jeanpatricksm.github.io/CREDSAN/
 
-## Como abrir
+Feita com React, TypeScript e Vite.
 
-Não precisa instalar nada: abra o `index.html` no navegador.
+## Como rodar
+
+Precisa do [Node](https://nodejs.org) 24 ou mais novo.
+
+```bash
+npm install       # só na primeira vez
+npm run dev       # abre a página e atualiza a cada alteração
+npm run build     # confere os tipos e gera a versão final em dist/
+npm run preview   # abre a versão final
+```
+
+Todo push na `main` publica a página sozinho, pelo GitHub Actions.
 
 ## Onde fica cada coisa
 
-| Arquivo | O que tem |
+| Pasta | O que tem |
 | --- | --- |
-| `index.html` | Textos e desenhos da página |
-| `css/style.css` | Navbar, carrossel e ajustes para celular |
-| `js/filme.js` | Animação do hero (iPhone e trajeto) |
-| `js/carrossel.js` | Carrossel "Para quem é este atendimento" |
-| `js/main.js` | Abas de serviços e navbar |
-| `img/` | Logo, ícone e imagem que aparece ao compartilhar o link |
+| `src/dados/` | Textos, telefones, serviços e dúvidas. Para mudar conteúdo, é só aqui |
+| `src/secoes/` | Cada parte da página, com o estilo ao lado |
+| `src/secoes/Hero/animacao/` | Animação do iPhone e do trajeto. Tempos e frases ficam em `roteiro.ts` |
+| `src/componentes/` | Peças repetidas: botão, título, logo, ícones |
+| `src/desenhos/` | Ilustrações dos serviços e do carrossel |
+| `src/estilos/` | Cores e estilo geral |
+| `public/img/` | Ícone da aba e imagem que aparece ao compartilhar o link |
+
+## Commits
+
+Seguem o [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/): `feat:`, `fix:`, `refactor:`, `docs:`, `style:`, `ci:`.
 
 ## Quando o nome novo for escolhido
 
-1. Trocar "Credsan" no `index.html` (título, descrição, navbar e conversa do iPhone).
-2. Trocar o logo na navbar do `index.html` e os arquivos em `img/`.
+1. Trocar o nome em `src/dados/empresa.ts`. Ele muda no título, na navbar e na conversa do iPhone.
+2. Trocar o logo em `src/componentes/Logo.tsx` e os arquivos em `public/img/`.
 3. Apagar a linha `noindex` do `index.html`, que hoje impede a página de aparecer no Google.
