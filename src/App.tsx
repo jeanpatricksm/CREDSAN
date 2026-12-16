@@ -5,6 +5,7 @@ import { Hero } from './secoes/Hero/Hero'
 import { Mudancas } from './secoes/Mudancas/Mudancas'
 import { Navbar } from './secoes/Navbar/Navbar'
 import { Passos } from './secoes/Passos/Passos'
+import { Rodape } from './secoes/Rodape/Rodape'
 import { Servicos } from './secoes/Servicos/Servicos'
 import { Unidades } from './secoes/Unidades/Unidades'
 
@@ -22,6 +23,7 @@ export function App() {
         <Duvidas />
         <Unidades />
       </main>
+      <Rodape />
     </>
   )
 }

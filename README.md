@@ -37,7 +37,7 @@ Seguem o [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0
 
 ## Logo e cores
 
-- O cifrão da marca fica em `src/componentes/cifrao.ts`: com riscos para tamanhos grandes e liso para os pequenos. O nome, com o cifrão no lugar do S, fica em `src/componentes/Logo.tsx`.
+- O cifrão da marca fica em `src/componentes/cifrao.ts`: com riscos para tamanhos grandes e liso para os pequenos. O nome, com o cifrão no lugar do S, fica em `src/componentes/Logo.tsx`, sozinho (`Logo`) ou com a frase embaixo (`LogoCompleto`).
 - As cores ficam em `src/estilos/global.css`.
 
 ## Quando o site for lançado
