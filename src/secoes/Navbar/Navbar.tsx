@@ -1,0 +1,44 @@
+import { useEffect, useState } from 'react'
+import { classes } from '../../componentes/classes'
+import { Logo } from '../../componentes/Logo'
+import { empresa } from '../../dados/empresa'
+import estilos from './Navbar.module.css'
+
+const links = [
+  { href: '#como', texto: 'Como funciona' },
+  { href: '#servicos', texto: 'Serviços' },
+  { href: '#duvidas', texto: 'Dúvidas' },
+  { href: '#unidades', texto: 'Unidades' },
+]
+
+/** Solta no topo; ao rolar, os itens se juntam em uma cápsula compacta. */
+export function Navbar() {
+  const [compacta, setCompacta] = useState(false)
+
+  useEffect(() => {
+    const aoRolar = () => setCompacta(window.scrollY > 40)
+    aoRolar()
+    window.addEventListener('scroll', aoRolar, { passive: true })
+    return () => window.removeEventListener('scroll', aoRolar)
+  }, [])
+
+  return (
+    <header className={classes(estilos.barra, compacta && estilos.compacta)}>
+      <div className={estilos.capsula}>
+        <a className={estilos.marca} href="#inicio" aria-label={`${empresa.nome}, início`}>
+          <Logo />
+        </a>
+        <nav className={estilos.links} aria-label="Principal">
+          {links.map(({ href, texto }) => (
+            <a key={href} href={href}>
+              {texto}
+            </a>
+          ))}
+        </nav>
+        <a className={estilos.falar} href="#unidades">
+          Falar com a gente
+        </a>
+      </div>
+    </header>
+  )
+}

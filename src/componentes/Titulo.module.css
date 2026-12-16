@@ -1,0 +1,10 @@
+.titulo {
+  margin: 0;
+  font: 400 clamp(36px, 4.3vw, 60px) / 1.08 var(--serifa);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.titulo em {
+  color: var(--ouro-texto);
+}

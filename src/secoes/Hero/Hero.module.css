@@ -1,0 +1,43 @@
+.secao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 44px 28px;
+  overflow: hidden;
+  padding: clamp(100px, 8vw, 124px) var(--margem) clamp(0px, 4vw, 60px);
+  background: var(--nevoa);
+}
+
+.texto {
+  display: flex;
+  flex: 1 1 440px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 26px;
+  min-width: min(100%, 300px);
+}
+
+.texto h1 {
+  margin: 0;
+  font: 400 clamp(45px, 5.2vw, 80px) / 1.02 var(--serifa);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.texto em {
+  display: block;
+  color: var(--ouro-texto);
+}
+
+.texto p {
+  max-width: 25em;
+  margin: 0;
+  color: #40536b;
+  font-size: clamp(18px, 1.4vw, 20px);
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

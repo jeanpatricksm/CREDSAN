@@ -1,0 +1,28 @@
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 99px;
+  background: var(--marinho);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.25s;
+}
+
+.botao:hover {
+  background: var(--azul);
+}
+
+.claro {
+  background: #fff;
+  color: var(--marinho);
+}
+
+.claro:hover {
+  background: var(--gelo);
+}

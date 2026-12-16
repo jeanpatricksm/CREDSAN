@@ -1,0 +1,48 @@
+.secao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 80px;
+  padding: clamp(84px, 9vw, 140px) var(--margem) clamp(72px, 8vw, 120px);
+}
+
+.titulo {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.lista {
+  flex: 1.8 1 440px;
+  min-width: min(100%, 300px);
+  border-top: 1px solid var(--linha);
+}
+
+.lista details {
+  border-bottom: 1px solid var(--linha);
+}
+
+.lista summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  font: 400 24px/1.25 var(--serifa);
+  letter-spacing: -0.015em;
+  list-style: none;
+  cursor: pointer;
+}
+
+.lista summary::-webkit-details-marker {
+  display: none;
+}
+
+.lista summary svg {
+  flex: none;
+}
+
+.lista p {
+  max-width: 38em;
+  margin: 0;
+  padding: 0 0 26px;
+  color: var(--texto);
+}

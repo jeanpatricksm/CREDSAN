@@ -1,0 +1,140 @@
+.cena {
+  position: relative;
+  flex: 1.5 1 600px;
+  min-width: min(100%, 300px);
+  max-width: 860px;
+  height: 640px;
+  margin-left: auto;
+}
+
+.painel {
+  position: absolute;
+  inset: 28px 0 28px 112px;
+  overflow: hidden;
+  border-radius: 40px;
+  background: var(--gelo);
+}
+
+.cor {
+  position: absolute;
+  inset: 0;
+}
+
+.aneis {
+  position: absolute;
+  top: 57%;
+  left: calc(50% + 102px);
+  width: 900px;
+  height: 900px;
+  margin: -450px 0 0 -450px;
+  opacity: 0.2;
+}
+
+/* área onde o filme é desenhado, à direita do celular */
+.tela {
+  position: absolute;
+  z-index: 3;
+  inset: 28px 0 28px 316px;
+  pointer-events: none;
+}
+
+.partes {
+  position: absolute;
+  z-index: 4;
+  right: 24px;
+  bottom: 42px;
+  left: 334px;
+  display: flex;
+  gap: 10px;
+  color: var(--marinho);
+}
+
+.partes button {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 0 8px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 600 13.5px/1.3 var(--sem-serifa);
+  text-align: left;
+  cursor: pointer;
+}
+
+.trilho {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  height: 4px;
+  margin-bottom: 7px;
+  border-radius: 9px;
+}
+
+.trilho::before,
+.trilho span {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+}
+
+.trilho::before {
+  opacity: 0.2;
+}
+
+.trilho span {
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+.pausar {
+  position: absolute;
+  z-index: 4;
+  top: 44px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--marinho);
+  cursor: pointer;
+}
+
+/* no celular a animação fica em cima e o iPhone aparece embaixo, cortado */
+@media (max-width: 820px) {
+  .cena {
+    height: 850px;
+  }
+
+  .painel {
+    inset: 0 0 auto;
+    height: 474px;
+    border-radius: 32px;
+  }
+
+  .aneis {
+    left: 50%;
+  }
+
+  .tela {
+    inset: -14px 0 auto;
+    height: 446px;
+  }
+
+  .partes {
+    top: 388px;
+    right: 20px;
+    bottom: auto;
+    left: 20px;
+    gap: 8px;
+  }
+
+  .pausar {
+    top: 12px;
+    right: 12px;
+  }
+}

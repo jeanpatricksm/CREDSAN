@@ -1,0 +1,329 @@
+.aparelho {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 304px;
+  height: 640px;
+}
+
+/* ---------- carcaça ---------- */
+
+.botao {
+  position: absolute;
+  width: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #1b2430, #5a6675);
+}
+
+.acao {
+  top: 118px;
+  left: -3px;
+  height: 26px;
+}
+
+.volumeMais {
+  top: 166px;
+  left: -3px;
+  height: 50px;
+}
+
+.volumeMenos {
+  top: 228px;
+  left: -3px;
+  height: 50px;
+}
+
+.ligar {
+  top: 186px;
+  right: -3px;
+  height: 80px;
+}
+
+.corpo {
+  position: absolute;
+  inset: 0;
+  border-radius: 54px;
+  background: linear-gradient(135deg, #6e7a8a 0%, #2a3442 14%, #1a222d 50%, #2a3442 86%, #7c8898 100%);
+  box-shadow:
+    0 44px 70px -30px rgba(13, 35, 64, 0.6),
+    0 8px 20px -8px rgba(13, 35, 64, 0.3);
+}
+
+.borda {
+  position: absolute;
+  inset: 3px;
+  border-radius: 51px;
+  background: #05080c;
+}
+
+.tela {
+  position: absolute;
+  inset: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 43px;
+  background: #e9f0f7;
+  font-size: 14.5px;
+  line-height: 1.36;
+}
+
+.tela b {
+  font-weight: 600;
+}
+
+/* ---------- topo ---------- */
+
+.cabecalho {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  border-bottom: 1px solid #d5dfea;
+  background: rgba(250, 252, 254, 0.96);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  height: 46px;
+  padding: 4px 20px 0 30px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.ilha {
+  position: absolute;
+  top: 11px;
+  left: 50%;
+  width: 86px;
+  height: 25px;
+  margin-left: -43px;
+  border-radius: 99px;
+  background: #05080c;
+}
+
+.ilha::after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, #2b4468, #0b1220 70%);
+}
+
+.contato {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 5px 14px 9px 8px;
+}
+
+.foto {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--marinho);
+}
+
+.nome {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.nome b {
+  font-size: 15.5px;
+}
+
+.nome small {
+  color: #5b6c82;
+  font-size: 12.5px;
+}
+
+/* ---------- conversa ---------- */
+
+.conversa {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.mensagens {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 12px 0;
+}
+
+.mensagem {
+  align-self: flex-start;
+  box-sizing: border-box;
+  max-width: 82%;
+  margin: 0;
+  padding: 9px 13px;
+  border-radius: 18px 18px 18px 5px;
+  background: #fff;
+  color: var(--marinho);
+  opacity: 0;
+  transform-origin: 0 100%;
+}
+
+.minha {
+  align-self: flex-end;
+  border-radius: 18px 18px 5px;
+  background: var(--marinho);
+  color: #fff;
+  transform-origin: 100% 100%;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 95%;
+  max-width: none;
+  padding: 13px 14px;
+}
+
+.documento {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.marcador {
+  flex: none;
+  box-sizing: border-box;
+  width: 18px;
+  height: 18px;
+  border: 2.25px solid var(--azul-claro);
+  border-radius: 50%;
+}
+
+.marcador span {
+  display: block;
+  margin: -2.25px;
+  opacity: 0;
+}
+
+.marcador svg {
+  display: block;
+}
+
+.assinado {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  max-width: 88%;
+  padding: 12px 14px;
+  background: var(--marinho);
+  color: #fff;
+}
+
+.assinado svg {
+  flex: none;
+}
+
+.assinado b {
+  display: block;
+}
+
+.assinado small {
+  color: var(--texto-claro);
+  font-size: 13px;
+}
+
+.digitando {
+  position: absolute;
+  top: 0;
+  left: 12px;
+  display: flex;
+  gap: 5px;
+  padding: 12px 14px;
+  border-radius: 18px 18px 18px 5px;
+  background: #fff;
+  opacity: 0;
+}
+
+.digitando i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8ca0b8;
+}
+
+/* ---------- campo de escrever ---------- */
+
+.escrever {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px 24px;
+  border-top: 1px solid #d5dfea;
+  background: rgba(250, 252, 254, 0.96);
+}
+
+/* barrinha de baixo do iPhone */
+.escrever::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  width: 104px;
+  height: 4.5px;
+  margin-left: -52px;
+  border-radius: 9px;
+  background: var(--marinho);
+}
+
+.campo {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  min-width: 0;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid #cbd8e6;
+  border-radius: 99px;
+  background: #fff;
+  color: #5b6c82;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+.enviar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--marinho);
+}
+
+@media (max-width: 820px) {
+  .aparelho {
+    top: 452px;
+    left: 50%;
+    margin-left: -152px;
+  }
+}

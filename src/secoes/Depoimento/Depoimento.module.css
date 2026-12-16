@@ -1,0 +1,21 @@
+.secao {
+  padding: clamp(84px, 9vw, 140px) var(--margem) 0;
+  text-align: center;
+}
+
+.secao blockquote {
+  max-width: 17em;
+  margin: 0 auto;
+  font: 400 clamp(34px, 4.3vw, 60px) / 1.12 var(--serifa);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.secao em {
+  color: var(--ouro-texto);
+}
+
+.secao p {
+  margin: 26px 0 0;
+  font-weight: 500;
+}
