@@ -71,41 +71,41 @@ export function Trajeto() {
         </g>
 
         <g data-filme="analise" opacity="0">
-          <path d={CAMINHO} fill="none" stroke="#5E7CA3" strokeWidth="3" strokeDasharray="1 11" strokeLinecap="round" />
+          <path d={CAMINHO} fill="none" stroke={cores.trilha} strokeWidth="3" strokeDasharray="1 11" strokeLinecap="round" />
           <path data-filme="caminho" d={CAMINHO} fill="none" stroke={cores.ouro} strokeWidth="5" strokeLinecap="round" />
           {ESTACOES.map(({ nome }) => (
             <g key={nome} data-filme="estacao">
-              <circle r="19" fill={cores.marinho} stroke="#5E7CA3" strokeWidth="3" />
+              <circle r="19" fill={cores.marca} stroke={cores.trilha} strokeWidth="3" />
               <Feito />
               <text y="46" textAnchor="middle" fill="#fff" fontSize="18" fontWeight="500">
                 {nome}
               </text>
             </g>
           ))}
-          <text x="220" y="462" textAnchor="middle" fill="#C6D5E6" fontSize="16">
+          <text x="220" y="462" textAnchor="middle" fill={cores.textoClaro} fontSize="16">
             A decisão é sempre da CAIXA.
           </text>
         </g>
 
         <g data-filme="resposta">
           <rect x="-92" y="-31" width="184" height="62" rx="26" fill="#fff" />
-          <text y="7.5" textAnchor="middle" fontSize="21" fill={cores.marinho}>
+          <text y="7.5" textAnchor="middle" fontSize="21" fill={cores.marca}>
             Vamos juntos.
           </text>
         </g>
 
-        <ellipse data-filme="sombra" rx="90" ry="10" fill={cores.marinho} opacity="0" />
+        <ellipse data-filme="sombra" rx="90" ry="10" fill={cores.marca} opacity="0" />
 
         <g data-filme="giro">
           <g data-filme="objeto">
-            <rect data-filme="abaPasta" x="-118" y="-104" width="96" height="60" rx="14" fill={cores.marinho} />
+            <rect data-filme="abaPasta" x="-118" y="-104" width="96" height="60" rx="14" fill={cores.marca} />
             <g data-filme="haste">
               <path d="M40-14H226a8 8 0 0 1 8 8V30a6 6 0 0 1-6 6H212a6 6 0 0 1-6-6V14H190V22a6 6 0 0 1-6 6H170a6 6 0 0 1-6-6V14H40z" fill={cores.ouro} />
               <path d="M40-14H226a8 8 0 0 1 8 7H40z" fill={cores.ouroClaro} />
             </g>
             <rect data-filme="bordaMoeda" fill={cores.bronze} opacity="0" />
             <g data-filme="virada">
-              <rect data-filme="forma" fill={cores.marinho} />
+              <rect data-filme="forma" fill={cores.marca} />
               <g data-filme="textoPedido">
                 <text y="8" textAnchor="middle" fontSize="22.5" fill="#fff">
                   {conversa.pedido}
@@ -120,14 +120,14 @@ export function Trajeto() {
                 </g>
               </g>
             </g>
-            <circle data-filme="furoChave" r="0" fill="#BFD3E8" />
+            <circle data-filme="furoChave" r="0" fill={cores.marcaSuave} />
           </g>
         </g>
 
         <Folhas />
 
         <g data-filme="frentePasta">
-          <path d="M-118-28a16 16 0 0 1 16-16H-40l16 18H102a16 16 0 0 1 16 16V68a16 16 0 0 1-16 16H-102a16 16 0 0 1-16-16z" fill={cores.azul} />
+          <path d="M-118-28a16 16 0 0 1 16-16H-40l16 18H102a16 16 0 0 1 16 16V68a16 16 0 0 1-16 16H-102a16 16 0 0 1-16-16z" fill={cores.marcaMedia} />
           <g data-filme="selo">
             <circle r="27" fill={cores.ouro} />
             <path d="m-11 0 8 8 15-16" fill="none" stroke="#fff" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />

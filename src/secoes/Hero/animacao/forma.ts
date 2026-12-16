@@ -1,3 +1,4 @@
+import { cores } from '../../../estilos/cores'
 import type { Medidas } from './medidas'
 import { type Pecas, misturarCores, mostrar, opacidade, posicionar, retangulo, transformar } from './pecas'
 import { type Instante, freando, saltando } from './tempo'
@@ -43,7 +44,7 @@ export function desenharForma(i: Instante, pecas: Pecas, forma: Forma) {
   transformar(pecas.objeto, posicionar(forma.x, forma.y + (flutuando ? forma.balanco * i.trecho(1.9, 2.3) : 0)))
 
   retangulo(pecas.forma, forma.largura, forma.altura, forma.raio)
-  pecas.forma.setAttribute('fill', misturarCores('#0D2340', '#D79A3C', i.valor(0, [8.65, 9.15, 1])))
+  pecas.forma.setAttribute('fill', misturarCores(cores.marca, cores.ouro, i.valor(0, [8.65, 9.15, 1])))
 
   opacidade(pecas.textoPedido, 1 - i.trecho(3.3, 3.5))
   transformar(pecas.textoPedido, `scale(${(forma.largura / 316).toFixed(4)})`)

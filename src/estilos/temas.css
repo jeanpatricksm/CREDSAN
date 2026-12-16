@@ -1,0 +1,55 @@
+/*
+ * Os três roxos em avaliação. Quem troca é o seletor embaixo da página (componentes/SeletorDeCor.tsx).
+ *
+ * marca: a cor principal, em botões, títulos e fundos escuros
+ * tinta: texto sobre fundos coloridos ou dourados, onde a marca clara demais ficaria difícil de ler
+ */
+
+/* Roxo real */
+:root {
+  --marca: #35155a;
+  --tinta: #35155a;
+  --marca-media: #6b3fa0;
+  --marca-clara: #bfa8d9;
+  --marca-suave: #d3c3e6;
+  --marca-fundo: #efe8f6;
+  --gelo: #e5dcf0;
+  --nevoa: #f5f1fa;
+  --linha: #e3d9ec;
+  --texto: #5b4b6b;
+  --texto-claro: #d8cae8;
+
+  /* iguais nos três */
+  --ouro: #d4a544;
+  --ouro-claro: #f0d490;
+  --ouro-texto: #9c7015;
+  --creme-fundo: #faf1e0;
+}
+
+:root[data-tema='800080'] {
+  --marca: #800080;
+  --tinta: #4d004d;
+  --marca-media: #a32ba3;
+  --marca-clara: #dba6db;
+  --marca-suave: #eac4ea;
+  --marca-fundo: #f8eaf8;
+  --gelo: #f4dcf4;
+  --nevoa: #fcf4fc;
+  --linha: #eddaed;
+  --texto: #654a65;
+  --texto-claro: #f2d5f2;
+}
+
+:root[data-tema='993399'] {
+  --marca: #993399;
+  --tinta: #4f1a4f;
+  --marca-media: #ad48ad;
+  --marca-clara: #dfb3df;
+  --marca-suave: #ebcdeb;
+  --marca-fundo: #f7ecf7;
+  --gelo: #f3e0f3;
+  --nevoa: #fbf5fb;
+  --linha: #eedfee;
+  --texto: #674d67;
+  --texto-claro: #fbeafb;
+}

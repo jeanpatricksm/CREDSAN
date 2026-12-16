@@ -48,7 +48,7 @@ export function cenaConversa(i: Instante, pecas: Pecas, medidas: Medidas['conver
   const texto = letras ? conversa.pedido.slice(0, letras) : 'Mensagem'
   if (pecas.campo.textContent !== texto) {
     pecas.campo.textContent = texto
-    pecas.campo.style.color = letras ? 'var(--marinho)' : ''
+    pecas.campo.style.color = letras ? 'var(--marca)' : ''
   }
   pecas.enviar.style.transform = `scale(${(1 - 0.2 * Math.sin(Math.PI * i.trecho(1, 1.22))).toFixed(3)})`
   pecas.enviar.style.opacity = letras || i.entre(0.3, 1.3) ? '1' : '0.45'

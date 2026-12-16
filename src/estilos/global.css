@@ -1,22 +1,8 @@
 :root {
-  --marinho: #0d2340;
-  --azul: #2f5d94;
-  --azul-claro: #a9c1dc;
-  --gelo: #dce7f3;
-  --nevoa: #eef3f9;
-  --azul-fundo: #e8eff7;
-  --creme-fundo: #faf1e0;
-  --ouro: #d79a3c;
-  --ouro-claro: #f0cf94;
-  --ouro-texto: #a0680f;
-  --texto: #4a5b70;
-  --texto-claro: #c6d5e6;
-  --linha: #dde5ee;
-
   --serifa: 'Newsreader', Georgia, serif;
   --sem-serifa: 'Figtree', 'Segoe UI', sans-serif;
   --margem: clamp(20px, 5.5vw, 88px);
-  --sombra: 0 22px 44px -22px rgba(13, 35, 64, 0.38);
+  --sombra: 0 22px 44px -22px color-mix(in srgb, var(--marca) 38%, transparent);
 }
 
 html {
@@ -28,7 +14,7 @@ html {
 body {
   margin: 0;
   background: #fff;
-  color: var(--marinho);
+  color: var(--marca);
   font: 400 17.5px/1.55 var(--sem-serifa);
 }
 

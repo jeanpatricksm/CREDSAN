@@ -15,7 +15,7 @@ const letras = [
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 366 144" fill="none" stroke={cores.marinho} strokeWidth="10" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true" className={className}>
+    <svg viewBox="0 0 366 144" fill="none" stroke={cores.marca} strokeWidth="10" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true" className={className}>
       {letras.map(({ letra, traco, cor }, i) => (
         <path key={letra} d={traco} stroke={cor} transform={`translate(${10 + 53 * i} 22)`} />
       ))}
@@ -27,7 +27,7 @@ export function Logo({ className }: { className?: string }) {
 export function SimboloLogo({ tamanho }: { tamanho: number }) {
   return (
     <svg viewBox="0 0 64 64" width={tamanho} height={tamanho} aria-hidden="true">
-      <path d={tracoCifrao} transform="translate(23.5 14.5) scale(.35) translate(9 0)" fill="none" stroke="#E6B04E" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={tracoCifrao} transform="translate(23.5 14.5) scale(.35) translate(9 0)" fill="none" stroke={cores.ouro} strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }

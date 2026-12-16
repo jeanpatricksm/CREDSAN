@@ -103,7 +103,5 @@ export function retangulo(peca: Element, largura: number, altura: number, raio: 
 }
 
 export function misturarCores(de: string, para: string, quanto: number) {
-  const canais = (cor: string) => [1, 3, 5].map((i) => Number.parseInt(cor.slice(i, i + 2), 16))
-  const fim = canais(para)
-  return `rgb(${canais(de).map((canal, i) => Math.round(canal * (1 - quanto) + fim[i] * quanto))})`
+  return `color-mix(in srgb, ${para} ${(quanto * 100).toFixed(1)}%, ${de})`
 }

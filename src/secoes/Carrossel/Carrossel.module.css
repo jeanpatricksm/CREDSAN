@@ -3,7 +3,7 @@
   position: relative;
   overflow: hidden;
   padding: clamp(52px, 4.8vw, 72px) 0 clamp(48px, 4.6vw, 68px);
-  color: var(--marinho);
+  color: var(--tinta);
   text-align: center;
   transition: color 0.25s 0.3s;
 }
@@ -88,8 +88,8 @@
   padding: 9px;
   border-radius: 30px;
   background: #fff;
-  box-shadow: 0 30px 50px -30px rgba(13, 35, 64, calc(0.25 + 0.4 * var(--c)));
-  color: var(--marinho);
+  box-shadow: 0 30px 50px -30px color-mix(in srgb, var(--marca) calc(25% + 40% * var(--c)), transparent);
+  color: var(--marca);
   transform-origin: 50% 100%;
   will-change: transform;
 }
@@ -107,7 +107,7 @@
   place-items: center;
   height: 212px;
   border-radius: 22px;
-  background: var(--azul-fundo);
+  background: var(--marca-fundo);
 }
 
 .carta:nth-child(even) .moldura {
@@ -209,7 +209,7 @@
   border: 0;
   border-radius: 50%;
   background: #fff;
-  color: var(--marinho);
+  color: var(--marca);
   cursor: pointer;
 }
 
@@ -220,7 +220,7 @@
   min-height: 54px;
   padding: 0 26px;
   border-radius: 99px;
-  background: var(--marinho);
+  background: var(--marca);
   color: #fff;
   font-weight: 600;
   text-decoration: none;
@@ -229,8 +229,8 @@
 }
 
 .escura .controles a {
-  background: #e9b65f;
-  color: var(--marinho);
+  background: var(--ouro);
+  color: var(--tinta);
 }
 
 @media (max-width: 820px) {

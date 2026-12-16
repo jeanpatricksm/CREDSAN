@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
+import './estilos/temas.css'
 import './estilos/global.css'
 
 const raiz = document.getElementById('raiz')

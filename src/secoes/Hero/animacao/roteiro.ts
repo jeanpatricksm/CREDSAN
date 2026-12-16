@@ -19,20 +19,20 @@ export const partes = [
 export const LIMITES_DAS_PARTES = [0, 3.35, 8.6, 11.45, DURACAO]
 
 export const titulos = [
-  { texto: 'Você conta', destaque: 'o que quer.', entra: 0.5, sai: 3.15, cor: '#0D2340', corDestaque: '#8F5A08' },
-  { texto: 'Nós cuidamos', destaque: 'da papelada.', entra: 3.7, sai: 7.95, cor: '#0D2340', corDestaque: '#7D4E06' },
-  { texto: 'A CAIXA', destaque: 'analisa.', entra: 8.95, sai: 11.4, cor: '#fff', corDestaque: '#F0CF94' },
-  { texto: 'Contrato', destaque: 'assinado!', entra: 12.05, sai: 14.1, cor: '#fff', corDestaque: '#F0CF94' },
-  { texto: 'Chave', destaque: 'na mão.', entra: 14.55, sai: 17.2, cor: '#0D2340', corDestaque: '#6E4300' },
+  { texto: 'Você conta', destaque: 'o que quer.', entra: 0.5, sai: 3.15, cor: 'var(--tinta)', corDestaque: '#8F5A08' },
+  { texto: 'Nós cuidamos', destaque: 'da papelada.', entra: 3.7, sai: 7.95, cor: 'var(--tinta)', corDestaque: '#7D4E06' },
+  { texto: 'A CAIXA', destaque: 'analisa.', entra: 8.95, sai: 11.4, cor: '#fff', corDestaque: 'var(--ouro-claro)' },
+  { texto: 'Contrato', destaque: 'assinado!', entra: 12.05, sai: 14.1, cor: '#fff', corDestaque: 'var(--ouro-claro)' },
+  { texto: 'Chave', destaque: 'na mão.', entra: 14.55, sai: 17.2, cor: 'var(--tinta)', corDestaque: '#6E4300' },
 ]
 
 /** Cor do painel. A nova se abre em círculo a partir da forma principal. */
 export const fundos = [
-  { inicio: 0, cor: '#DCE7F3' },
+  { inicio: 0, cor: 'var(--gelo)' },
   { inicio: 3.35, cor: '#F8E5BF' },
-  { inicio: 8.6, cor: '#0D2340' },
-  { inicio: 14.2, cor: '#BFD3E8' },
-  { inicio: 17.25, cor: '#DCE7F3' },
+  { inicio: 8.6, cor: 'var(--marca)' },
+  { inicio: 14.2, cor: 'var(--marca-suave)' },
+  { inicio: 17.25, cor: 'var(--gelo)' },
 ]
 
 /** Quando cada mensagem aparece, na ordem em que estão no Iphone.tsx. */

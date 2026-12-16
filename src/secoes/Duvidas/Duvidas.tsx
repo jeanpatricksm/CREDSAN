@@ -15,8 +15,8 @@ export function Duvidas() {
             <summary>
               <span>{pergunta}</span>
               <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
-                <circle cx="18" cy="18" r="18" fill="#E8EFF7" />
-                <path d="M18 11.5v13M11.5 18h13" stroke={cores.marinho} strokeWidth="2" />
+                <circle cx="18" cy="18" r="18" fill={cores.marcaFundo} />
+                <path d="M18 11.5v13M11.5 18h13" stroke={cores.marca} strokeWidth="2" />
               </svg>
             </summary>
             <p>{resposta}</p>

@@ -5,7 +5,7 @@ import { Desenho } from './Desenho'
 export function Plano() {
   return (
     <Desenho>
-      <path fill={cores.azulClaro} d="M30 174h300v9H30z" />
+      <path fill={cores.marcaClara} d="M30 174h300v9H30z" />
       <rect x="44" y="160" width="50" height="12" rx="6" fill={cores.ouro} />
       <rect x="44" y="160" width="30" height="5" rx="2.5" fill={cores.ouroClaro} />
       <rect x="104" y="160" width="50" height="12" rx="6" fill={cores.ouro} />

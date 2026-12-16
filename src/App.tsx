@@ -1,3 +1,4 @@
+import { SeletorDeCor } from './componentes/SeletorDeCor'
 import { Carrossel } from './secoes/Carrossel/Carrossel'
 import { Depoimento } from './secoes/Depoimento/Depoimento'
 import { Duvidas } from './secoes/Duvidas/Duvidas'
@@ -22,6 +23,7 @@ export function App() {
         <Duvidas />
         <Unidades />
       </main>
+      <SeletorDeCor />
     </>
   )
 }

@@ -6,7 +6,7 @@
   min-height: 52px;
   padding: 0 26px;
   border-radius: 99px;
-  background: var(--marinho);
+  background: var(--marca);
   color: #fff;
   font-weight: 600;
   text-decoration: none;
@@ -15,12 +15,12 @@
 }
 
 .botao:hover {
-  background: var(--azul);
+  background: var(--marca-media);
 }
 
 .claro {
   background: #fff;
-  color: var(--marinho);
+  color: var(--marca);
 }
 
 .claro:hover {

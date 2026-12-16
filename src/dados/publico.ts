@@ -28,7 +28,7 @@ export const perfis: Perfil[] = [
     resposta: 'A gente começa por uma conversa, explica as opções e faz a simulação com você.',
     mensagem: 'Quero comprar minha primeira casa.',
     Desenho: Chave,
-    fundo: '#DCE7F3',
+    fundo: 'var(--gelo)',
     destaque: '#8F5A08',
   },
   {
@@ -46,7 +46,7 @@ export const perfis: Perfil[] = [
     resposta: 'Como despachante imobiliário, cuidamos de certidões, matrícula e registro por você.',
     mensagem: 'Preciso de ajuda com cartório e documentos.',
     Desenho: Cartorio,
-    fundo: '#BFD3E8',
+    fundo: 'var(--marca-suave)',
     destaque: '#7D4E06',
   },
   {
@@ -64,8 +64,8 @@ export const perfis: Perfil[] = [
     resposta: 'Seguro residencial para a casa e seguro de vida para quem mora nela.',
     mensagem: 'Quero saber sobre seguros.',
     Desenho: Seguro,
-    fundo: '#0D2340',
-    destaque: '#F0CF94',
+    fundo: 'var(--marca)',
+    destaque: 'var(--ouro-claro)',
     escuro: true,
   },
   {

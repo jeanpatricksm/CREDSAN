@@ -30,14 +30,14 @@
 .opcao {
   padding: 13px 18px;
   border-radius: 14px;
-  background: #f1f5f9;
+  background: var(--marca-fundo);
   color: var(--texto);
   font-weight: 500;
   text-align: center;
 }
 
 .escolhida {
-  background: var(--marinho);
+  background: var(--marca);
   color: #fff;
   font-weight: 600;
 }
@@ -45,7 +45,7 @@
 .progresso {
   height: 8px;
   border-radius: 9px;
-  background: #e3ebf4;
+  background: var(--gelo);
 }
 
 .progresso div {
@@ -70,7 +70,7 @@
   box-sizing: border-box;
   width: 18px;
   height: 18px;
-  border: 2.25px solid var(--azul-claro);
+  border: 2.25px solid var(--marca-clara);
   border-radius: 50%;
 }
 
@@ -112,7 +112,7 @@
 }
 
 .feita {
-  background: var(--marinho);
+  background: var(--marca);
 }
 
 .atual {
@@ -121,7 +121,7 @@
 }
 
 .proxima {
-  border: 3px solid var(--azul-claro);
+  border: 3px solid var(--marca-clara);
 }
 
 .porta {

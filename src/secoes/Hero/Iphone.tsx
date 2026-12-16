@@ -47,7 +47,7 @@ export function Iphone() {
               <BarraDeStatus />
               <span className={estilos.ilha} />
               <div className={estilos.contato}>
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke={cores.azul} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke={cores.marcaMedia} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
                   <path d="m15 5-7 7 7 7" />
                 </svg>
                 <span className={estilos.foto}>
@@ -57,7 +57,7 @@ export function Iphone() {
                   <b>{empresa.nome}</b>
                   <small>online</small>
                 </span>
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke={cores.azul} strokeWidth="2" strokeLinejoin="round">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke={cores.marcaMedia} strokeWidth="2" strokeLinejoin="round">
                   <path d="M6.6 3.5h3l1.6 4.3-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4.3 1.6v3c0 1.1-.9 2-2 2A15.9 15.9 0 0 1 4.6 5.5c0-1.1.9-2 2-2z" />
                 </svg>
               </div>
@@ -99,7 +99,7 @@ export function Iphone() {
             </div>
 
             <div className={estilos.escrever}>
-              <svg viewBox="0 0 24 24" width="24" height="24" stroke={cores.azul} strokeWidth="2.2" strokeLinecap="round">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke={cores.marcaMedia} strokeWidth="2.2" strokeLinecap="round">
                 <path d="M12 5v14M5 12h14" />
               </svg>
               <span className={estilos.campo} data-filme="campo">
