@@ -1,4 +1,25 @@
+/*
+ * marca: a cor principal (Orquídea), em botões, títulos e fundos escuros
+ * tinta: texto sobre fundos coloridos ou dourados, onde a marca ficaria difícil de ler
+ */
 :root {
+  --marca: #993399;
+  --tinta: #4f1a4f;
+  --marca-media: #ad48ad;
+  --marca-clara: #dfb3df;
+  --marca-suave: #ebcdeb;
+  --marca-fundo: #f7ecf7;
+  --gelo: #f3e0f3;
+  --nevoa: #fbf5fb;
+  --linha: #eedfee;
+  --texto: #674d67;
+  --texto-claro: #fbeafb;
+
+  --ouro: #d4a544;
+  --ouro-claro: #f0d490;
+  --ouro-texto: #9c7015;
+  --creme-fundo: #faf1e0;
+
   --serifa: 'Newsreader', Georgia, serif;
   --sem-serifa: 'Figtree', 'Segoe UI', sans-serif;
   --margem: clamp(20px, 5.5vw, 88px);

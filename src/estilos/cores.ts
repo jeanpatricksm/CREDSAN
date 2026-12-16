@@ -1,6 +1,6 @@
 /**
  * Cores usadas nos desenhos e na animação.
- * Os valores ficam só em temas.css; aqui são atalhos, para tudo mudar junto quando o tema muda.
+ * Os valores ficam só em global.css; aqui são atalhos.
  */
 export const cores = {
   marca: 'var(--marca)',
